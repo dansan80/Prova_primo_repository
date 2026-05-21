@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il mio primo giornale online</title>
+</head>
+<body>
+    
+    <!--Navigazione-->
+    <div>
+        <ul>
+            <li>
+                <a href="https://www.google.com">Primo link</a>
+            </li>
+
+            <li>Secondo link</li>
+            <li>Terzo link</li>
+            
+            
+        </ul>
+        
+        
+    </div>
+    
+    <h1>Titolo del mio giornale online</h1>
+    <!--Introduzione-->
+    <div>
+        
+        <h2>Sottotitolo del giornale</h2>
+        <p>Testo1</p>
+    
+        <p>Testo2 <strong>tag strong</strong> <em>tag em</em></p>
+    </div>
+    
+    <div>
+        
+        <div>
+            
+            <h3>Titolo del singolo articolo</h3>
+            <h4>Sottotitolo del singolo articolo</h4>
+            <p>Articolo, clicca qui</p>
+            <img src="https://picsum.photos/300/200" alt="Immagine relativa al primo articolo">
+            
+            <address>Tizio Caio</address>
+            <p>Pubblicato il <time>15/05/2026</time></p>
+            
+            <a href="#">Leggi l'articolo completo</a>
+            
+        </div>
+        
+        
+        
+    </div>
+    <div>
+        
+        <div>
+            
+            <h3>Titolo del singolo articolo</h3>
+            <h4>Sottotitolo del singolo articolo</h4>
+            <p>Articolo, clicca qui</p>
+            <img src="https://picsum.photos/300/200" alt="Immagine relativa al primo articolo">
+            
+            <address>Tizio Caio</address>
+            <p>Pubblicato il <time>15/05/2026</time></p>
+            
+            <a href="#">Leggi l'articolo completo</a>
+            
+        </div>
+        
+        
+        
+    </div>
+    <div>
+        
+        <div>
+            
+            <h3>Titolo del singolo articolo</h3>
+            <h4>Sottotitolo del singolo articolo</h4>
+            <p>Articolo, clicca qui</p>
+            <img src="https://picsum.photos/300/200" alt="Immagine relativa al primo articolo">
+            
+            <address>Tizio Caio</address>
+            <p>Pubblicato il <time>15/05/2026</time></p>
+            
+            <a href="#">Leggi l'articolo completo</a>
+            
+        </div>
+        
+        
+        
+    </div>
+    <div>
+        
+        <div>
+            
+            <h3>Titolo del singolo articolo</h3>
+            <h4>Sottotitolo del singolo articolo</h4>
+            <p>Articolo, clicca qui</p>
+            <img src="https://picsum.photos/300/200" alt="Immagine relativa al primo articolo">
+            
+            <address>Tizio Caio</address>
+            <p>Pubblicato il <time>15/05/2026</time></p>
+            
+            <a href="#">Leggi l'articolo completo</a>
+            
+        </div>
+        
+        
+        
+    </div>
+</body>
+</html>
